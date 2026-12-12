@@ -1,5 +1,9 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "dependencyDashboard": {
+    "enabled": true,
+    "labels": ["dependencies"]
+  },
   "extends": [
     "config:recommended",
     "docker:pinDigests",
